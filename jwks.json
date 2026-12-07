@@ -2,10 +2,10 @@
   "keys": [
     {
       "kty": "RSA",
-      "use": "sig",
+      "kid": "scheduling-agent-key-20261206-2342",
       "alg": "RS384",
-      "kid": "scheduling-agent-key-1",
-      "n": "3T3m1gc7Eioa2U0GuR5kihhRhLhgtxWkyxb76Pwo6wiPi7bcNUc3cr5s0rKug0Mr8eQLNdbl7IJvpIQbxngFSPoRc275vAr4W9f__tQnbkHuK-nFvvvOrfk5bgLiCcF81dBh8SCyZkpbFW6RXMEnJ2GVIHoU5q2G0LOXbs8cwPEjHmbfSZ1RvLId68EHcDP27aViDY6v5Np_qBnB1hW89jfqwddhLBvUXlawminDMbglyRnjdj7ubJ_UjrRWvnOA4gymZdQ14Fd2Qo-EPNeFbwy2qe2Ki9m3ga1iu3-YzNIBdaeMw_P_iRVrv3bDy9m5ur8r3NjP_pDUstRAOvoYZw",
+      "use": "sig",
+      "n": "oht7CjtgO9SQeOAk4_pfj02vqRldtw-6uKW-8MaP-KQixpt2Cqn25L5IgR-mi65bMRjIexSpgqRMpOWUFii24VYXbZsYG35c3SPIi1bMPw8OWd3RJXwHu0pT0JdaWNlxTej8qlct9Cbwi4G3oWkGC61lWHdsuuRgAkiEVsjJ16zgzFPe2xf-Gzd1yRt8xdfPdCLf0FQgET8Z3-5Q3ZFe2RLv08mhyLgnrykqTZhPC5aD2XwCUMiLHngoFVlji2RCcM1kOoBOPK5Lf-vcSTMXxBI6U1IFop6BxZW8iVZThaPuSUSYwuldywetwk4pHyQe_o4PjoiI7xbRJ7WU6tHkLw",
       "e": "AQAB"
     }
   ]
